@@ -25,6 +25,6 @@ Trabalho na interseção entre **hardware digital**, **computação quântica** 
 
 ## 🛠️ Ferramentas
 
-**Hardware:** SystemVerilog · VHDL · UVM · Vivado · Quartus · FPGA
-**Linguagens:** Python · C/C++ · JavaScript/TypeScript
+**Hardware:** SystemVerilog · VHDL · UVM · Vivado · Quartus · FPGA<br>
+**Linguagens:** Python · C/C++ · JavaScript/TypeScript<br>
 **Outros:** ROS · Gazebo · Docker · Git · Linux
