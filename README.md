@@ -10,15 +10,9 @@ class:       Hardware Engineer / Researcher
 guilds:      [UFBA, QuIIN, UFRN]
 spawn_point: Natal, Brazil
 main_quest:  Quantum Technologies
-side_quests: [Artificial Intelligence, RISC-V, UVM verification, FPGA, mobile robotics]
+side_quests: [Artificial Intelligence, RISC-V, UVM, FPGA]
 status:      online — always grinding for the next skill
 ```
-
-### `> GUILDS`
-
-- **UFBA** — Graduate studies in Electrical and Computer Engineering
-- **QuIIN** — Researcher in Quantum Technologies
-- **UFRN** — IT Technician, IMD
 
 ### `> SKILL_TREE`
 
